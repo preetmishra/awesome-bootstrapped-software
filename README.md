@@ -54,6 +54,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [CodeOtter](https://codeotter.io) - Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates and posts inline fixes, using local GGUF models or your own API key. Free to self-host.
 - [YYLO](https://yylo.dev) - Free and open-source command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. MIT licensed; runs locally on your machine.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for sending transactional and bulk email, with official SDKs, webhooks and email logs.
+- [Poket Dev](https://poketdev.com) - Flat-rate subscription for unlimited software development requests, built directly by the founder.
 
 ## E-commerce
 
