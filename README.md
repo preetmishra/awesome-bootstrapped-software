@@ -70,6 +70,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [ZikCards](https://zikcards.com) - Virtual Visa and Mastercard cards in USD for ad spend, SaaS and subscriptions, funded with USDT or USDC. $5 per card, no monthly fee.
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
+- [CashFlow13Week](https://cashflow13.hanzilla.co) - Browser-local 13-week direct cash flow rollforward, ABL borrowing base, and bank debt covenant calculator. Free browser tool (zero server uploads); $29 one-time Excel/PDF pack; MIT CLI companion.
 
 ## Marketing
 
