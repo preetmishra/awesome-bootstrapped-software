@@ -70,6 +70,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [ZikCards](https://zikcards.com) - Virtual Visa and Mastercard cards in USD for ad spend, SaaS and subscriptions, funded with USDT or USDC. $5 per card, no monthly fee.
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
+- [Billsmith](https://billsmith.app) - Quote to invoice in one tap for UK and US tradespeople: an iPhone app that keeps work on the phone, plus a free no-signup invoice, estimate and receipt maker on the web. Free to start; monthly, yearly or pay once.
 
 ## Marketing
 
