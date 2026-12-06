@@ -130,6 +130,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Stopover](https://flystopover.com) - A multi-city trip planner that prices every order of your cities to find the cheapest trip.
 - [TattooTryOn](https://tattootryon.app/) - For anyone planning a tattoo: try designs on your own skin, generate new ones from a text idea, and turn finished art into a stencil for your artist.
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
+- [Cachecool](https://cache.cool) - Website builder for small-business sites: pick a finished HTML template, edit the text, images and links, and publish to a subdomain or your own domain. Free to start, with paid plans for custom domains and more sites.
 
 ## Contributing
 
