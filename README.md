@@ -111,6 +111,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## SEO
 
 - [SellerMind](https://thesellermind.com) - Indie-built Etsy SEO research tool with keyword volume, competitor analysis, listing optimizer, and an AI-assisted listing rewriter. One Pro plan at $19.99/mo or $199/yr.
+- [Sitewalk](https://sitewalkseo.com/) - Technical SEO audits inside ChatGPT, with ranked fixes and email alerts for new serious problems.
 
 ## Utilities
 
