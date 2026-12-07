@@ -55,6 +55,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [YYLO](https://yylo.dev) - Free and open-source command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. MIT licensed; runs locally on your machine.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for sending transactional and bulk email, with official SDKs, webhooks and email logs.
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first data workbench for VS Code and Cursor that opens multi-GB Apache Parquet, SQLite (>250 MB), Excel, CSV, and JSONL files with zero native binaries plus primary-key Visual Git Diff. Free forever for viewing; Pro $6.99/mo, $19/yr, or $29 lifetime.
+- [Kliv](https://kliv.dev) - AI app builder: describe a web app in plain language and it builds and hosts it, with database, sign-in, payments through your own Stripe account and email built in. Free plan available.
 
 ## E-commerce
 
