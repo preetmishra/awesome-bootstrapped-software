@@ -56,6 +56,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [YYLO](https://yylo.dev) - Free and open-source command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. MIT licensed; runs locally on your machine.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for sending transactional and bulk email, with official SDKs, webhooks and email logs.
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first data workbench for VS Code and Cursor that opens multi-GB Apache Parquet, SQLite (>250 MB), Excel, CSV, and JSONL files with zero native binaries plus primary-key Visual Git Diff. Free forever for viewing; Pro $6.99/mo, $19/yr, or $29 lifetime.
+- [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 
 ## E-commerce
 
