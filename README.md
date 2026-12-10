@@ -88,6 +88,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [QuestionPunk](https://www.questionpunk.com) - Surveys and AI-moderated chat and voice interviews with follow-up questions, plus response reports and cross-tabs. Free plan available.
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
 - [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
+- [Vidmoat](https://vidmoat.com) - Hosted AI video editor: describe the edit in plain English, review it on a real multi-track timeline, then export. Works in the browser, in Telegram and over MCP. Free plan available, paid plans from $19/mo.
 
 ## Productivity
 
