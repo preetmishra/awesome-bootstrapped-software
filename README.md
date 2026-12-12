@@ -89,6 +89,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
 - [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
 - [Cueston](https://cueston.com) - AI agents that demo your SaaS to website visitors and guide users inside it, with product tours, tooltips, onboarding checklists and surveys from one snippet. Free plan available, unlimited seats on every plan.
+- [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 
 ## Productivity
 
