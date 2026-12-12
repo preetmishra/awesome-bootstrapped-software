@@ -88,6 +88,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [QuestionPunk](https://www.questionpunk.com) - Surveys and AI-moderated chat and voice interviews with follow-up questions, plus response reports and cross-tabs. Free plan available.
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
 - [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
+- [Cueston](https://cueston.com) - AI agents that demo your SaaS to website visitors and guide users inside it, with product tours, tooltips, onboarding checklists and surveys from one snippet. Free plan available, unlimited seats on every plan.
 
 ## Productivity
 
