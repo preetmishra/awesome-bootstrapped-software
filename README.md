@@ -27,6 +27,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## Communication & Collaboration
 
 - [EpicMail](https://epicmail.org/?utm_source=github&utm_medium=referral&utm_campaign=epicmail_github_catalogs_2026&utm_content=awesome_bootstrapped_software) - A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3. A valid card is required before connecting accounts; the Adventurer plan remains $0 unless the user upgrades.
+- [TrustyTouch](https://trustytouch.com) - Tap-to-share digital business card with QR code and link sharing, one-tap vCard saving, and an inbox for contact details visitors leave.
 
 ## Compliance
 
