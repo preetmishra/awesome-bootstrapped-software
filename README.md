@@ -31,6 +31,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## Compliance
 
 - [ComplyOnSite](https://complyonsite.com/) - Construction health, safety and environmental compliance software for UK contractors.
+- [Proofile Business Due Diligence](https://proofile.ai/diligence) - 60-second automated non-FCRA public-records screening for founders, agencies, and dealmakers covering corporate filings, dissolved LLCs, civil litigation, and liens. Free Risk Grade preview; $49 one-time full dossier + Executive PDF (no subscription).
 
 ## CRM
 
