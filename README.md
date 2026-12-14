@@ -59,6 +59,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first data workbench for VS Code and Cursor that opens multi-GB Apache Parquet, SQLite (>250 MB), Excel, CSV, and JSONL files with zero native binaries plus primary-key Visual Git Diff. Free forever for viewing; Pro $6.99/mo, $19/yr, or $29 lifetime.
 - [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
+- [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
 
 ## E-commerce
 
