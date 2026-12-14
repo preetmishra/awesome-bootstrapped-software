@@ -27,6 +27,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## Communication & Collaboration
 
 - [EpicMail](https://epicmail.org/?utm_source=github&utm_medium=referral&utm_campaign=epicmail_github_catalogs_2026&utm_content=awesome_bootstrapped_software) - A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3. A valid card is required before connecting accounts; the Adventurer plan remains $0 unless the user upgrades.
+- [TrustyTouch](https://trustytouch.com) - Tap-to-share digital business card with QR code and link sharing, one-tap vCard saving, and an inbox for contact details visitors leave.
 
 ## Compliance
 
@@ -43,6 +44,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Deacon](https://heydeacon.com) - AI support chat that answers your customers from your own docs and asks for their email when it can't. Free plan available.
 - [Pipp](https://pipp.so) - Shared inbox for small support teams. Work in it yourself with built-in AI, or connect your own agent over MCP. Free.
 - [SealReply](https://www.sealreply.com) - Live chat for small website teams, with live visitors, offline email capture and encrypted chat history. Free plan available.
+- [Flatzer](https://flatzer.com/en) - AI agent for small businesses that answers customers on the website, WhatsApp and Telegram, books appointments and hands the conversation to a person when needed. 14-day free trial.
 
 ## Developer Tools
 
@@ -55,6 +57,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [YYLO](https://yylo.dev) - Free and open-source command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. MIT licensed; runs locally on your machine.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for sending transactional and bulk email, with official SDKs, webhooks and email logs.
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first data workbench for VS Code and Cursor that opens multi-GB Apache Parquet, SQLite (>250 MB), Excel, CSV, and JSONL files with zero native binaries plus primary-key Visual Git Diff. Free forever for viewing; Pro $6.99/mo, $19/yr, or $29 lifetime.
+- [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
 
 ## E-commerce
@@ -72,6 +75,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [ZikCards](https://zikcards.com) - Virtual Visa and Mastercard cards in USD for ad spend, SaaS and subscriptions, funded with USDT or USDC. $5 per card, no monthly fee.
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
+- [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
 
 ## Marketing
 
@@ -85,6 +89,11 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Kicklace](https://kicklace.com) - Lifecycle email for SaaS founders: writes your welcome, onboarding and failed-payment emails from your website and sends them when customers act. Free up to 1,000 contacts, Starter $25/mo.
 - [QuestionPunk](https://www.questionpunk.com) - Surveys and AI-moderated chat and voice interviews with follow-up questions, plus response reports and cross-tabs. Free plan available.
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
+- [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
+- [Cueston](https://cueston.com) - AI agents that demo your SaaS to website visitors and guide users inside it, with product tours, tooltips, onboarding checklists and surveys from one snippet. Free plan available, unlimited seats on every plan.
+- [Chime Scheduler](https://schedule.getchime.co) - Schedule and publish posts to LinkedIn, X, YouTube, Bluesky, Mastodon and 10 more networks from ChatGPT, Claude or any MCP app. Free with no channel limit; X posts cost 5 cents, or 75 cents with a link.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
+- [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 
 ## Productivity
 
@@ -109,6 +118,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Drevon](https://www.drevon.dev) - Mac app that connects to your Claude Code or Codex and turns it into an end-to-end GTM operator: research, grunt work, analysis and actions across your stack from a single prompt, in your own browser with your own logins.
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents, with flat plans from $29/mo and no credits.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings. Plans from €97/month with a 14-day free trial.
+- [ClientHuntAi](https://clienthuntai.com) - Lead generation tool that finds local business clients on Google Maps for freelancers and agencies.
 
 ## SEO
 
@@ -134,6 +144,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [TattooTryOn](https://tattootryon.app/) - For anyone planning a tattoo: try designs on your own skin, generate new ones from a text idea, and turn finished art into a stencil for your artist.
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
+- [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
 
 ## Contributing
 
