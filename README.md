@@ -135,6 +135,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [FaceScreen](https://facescreenapp.com) - Show your face and brand on top of everything else.
 - [KeyScreen](https://keyscreenapp.com) - Show key presses on your screen.
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
+- [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire and breaker size, voltage drop and conduit fill from NEC and IEC tables for iPhone and Android, with every step shown and PDF reports for clients. Works offline, no account, no ads. Free tier; Pro is yearly, monthly or a one-time purchase.
 
 ## Other
 
@@ -149,6 +150,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
 - [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
+- [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors on iPhone and Android, emailed as a PDF in one tap. Works offline, no account, no ads. Free for one project; Pro is one price per company, not per user: yearly, monthly or once for life.
 
 ## Contributing
 
