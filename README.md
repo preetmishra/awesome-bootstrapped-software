@@ -78,6 +78,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
 - [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
+- [AuraInvoice](https://aurainvoice.com) - Cloud invoicing, auto-stock inventory deduction, AI receipt OCR, time tracking, and real-time P&L reports for freelancers and small businesses. Free Forever plan; Pro $19/mo.
 
 ## Marketing
 
