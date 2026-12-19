@@ -149,6 +149,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
 - [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
+- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting with weekly billing from €0.99, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
 
 ## Contributing
 
