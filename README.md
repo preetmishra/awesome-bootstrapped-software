@@ -151,7 +151,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
 - [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
 - [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads. Pay once, no subscription.
-- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting with weekly billing from €0.99, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
+- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
 
 ## Contributing
 
