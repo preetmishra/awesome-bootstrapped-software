@@ -152,6 +152,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
 - [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads. Pay once, no subscription.
 - [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
+- [JLPT Read](https://jlptread.com) - Graded Japanese reading stories (JLPT N5–N1) with toggleable furigana, synchronized audio, kanji stroke-order animations, and printable PDF worksheets on web, iOS, and Android. Free starter stories and no-login tools; optional Pro plan.
 
 ## Contributing
 
