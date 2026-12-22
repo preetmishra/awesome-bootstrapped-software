@@ -78,6 +78,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
 - [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
+- [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
 
 ## Marketing
 
@@ -93,7 +94,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
 - [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
 - [Cueston](https://cueston.com) - AI agents that demo your SaaS to website visitors and guide users inside it, with product tours, tooltips, onboarding checklists and surveys from one snippet. Free plan available, unlimited seats on every plan.
-- [Chime Scheduler](https://schedule.getchime.co) - Schedule and publish posts to LinkedIn, X, YouTube, Bluesky, Mastodon and 10 more networks from ChatGPT, Claude or any MCP app. Free with no channel limit; X posts cost 5 cents, or 75 cents with a link.
+- [Chime Scheduler](https://schedule.getchime.co) - Schedule and publish posts to Facebook Pages, Instagram, Threads, LinkedIn, X and 13 more networks from ChatGPT, Claude or any MCP app. Free with no channel limit; X posts cost 5 cents, or 75 cents with a link.
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 - [PodAnswer](https://podanswer.com) - Podcast discovery site that turns episode transcripts into searchable answer pages, each quote timestamped back to the audio and credited to the show. Every listed show gets a free page the host can claim. Free to list and browse, paid plans for published answer articles.
@@ -150,6 +151,8 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
 - [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
+- [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads. Pay once, no subscription.
+- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
 - [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors, sent as a PDF in one tap.
 
 ## Contributing
