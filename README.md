@@ -60,6 +60,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
 - [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
+- [Sendly](https://sendly.now/?ref=github) - Email API for transactional sends, marketing campaigns and workflows. Free for 5,000 emails a month, then pay per email sent with no monthly fee.
 
 ## E-commerce
 
