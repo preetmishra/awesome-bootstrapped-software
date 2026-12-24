@@ -66,6 +66,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [HonorBox](https://honorboxx.github.io/honorbox/) - Sell digital products with just Stripe and GitHub: static storefront, checkout via Stripe Payment Links, delivery via private repo invites. MIT engine, $0/month, 0% platform fee.
 - [Listvane](https://listvane.com/?ref=awesome-bootstrapped-software) - Scans an online store's public pages for what Google Merchant Center reviews flag, then lists each issue with the page and the fix.
 - [Hang a Masterpiece](https://hangamasterpiece.com/) - Framed prints of 135,000 public-domain paintings from museum open-access collections, with a free AI assistant that suggests artworks, sizes and frames from a photo of your wall. Framed prints from €89 / $129.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Browser-local 4x6 thermal shipping label cropper with SKU packing notes and pick lists for e-commerce sellers; files stay on your device. 5 watermark-free exports/day free; $14.99-$19 one-time unlimited.
 
 ## Finance & Accounting
 
