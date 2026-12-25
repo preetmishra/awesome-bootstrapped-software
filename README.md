@@ -60,6 +60,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
 - [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
+- [WireGuard Manager](https://wg.vpnsmith.com) - Hosted dashboard for WireGuard servers and peers with automatic IP allocation, key rotation, .conf downloads and QR codes. Free for 1 server and 3 peers.
 
 ## E-commerce
 
