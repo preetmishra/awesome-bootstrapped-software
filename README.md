@@ -83,6 +83,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
 - [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
 - [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
+- [Debark Appraisal](https://debark.io/tools) - Free estimate of what a small software project or website could sell for, with a likely range.
 - [Paycheck50](https://paycheck50.com) - Free take-home pay calculators for all 50 US states and DC, with federal and state withholding from official IRS and state rates. No signup.
 
 ## Marketing
@@ -143,6 +144,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
 - [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
 - [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
+- [Mouse Jiggler for Mac](https://mousejigglermac.com) - Menu-bar app that keeps a Mac awake by moving the pointer after an idle delay, with adjustable range, interval and schedule. Free; optional PRO features.
 
 ## Other
 
