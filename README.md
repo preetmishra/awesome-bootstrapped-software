@@ -142,6 +142,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
 - [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
 - [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
+- [Zetrenoid](https://zetrenoid.com) - Free browser-based tools for CSV, Excel, JSONL, Parquet and SQLite files; no signup and files stay on your device.
 
 ## Other
 
