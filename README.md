@@ -79,6 +79,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
 - [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
 - [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
+- [SmartBizCalc](https://smartbizcalc.com) - 700+ free calculators for small business owners covering self-employment tax, payroll, 1099 vs W-2, break-even analysis, and contractor pricing. No sign-up required.
 
 ## Marketing
 
