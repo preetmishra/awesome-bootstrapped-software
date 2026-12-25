@@ -115,6 +115,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Yellow Tomato](https://yellowtomato.app) - Pomodoro timer for Chrome, iPhone and iPad that blocks distracting sites and apps only while you focus. Free, no account.
 - [Greetigo](https://greetigo.com/employee-birthday-tracker) - Keeps a team's birthdays and work anniversaries in one list and emails the manager the day before and on the day of each, with a message ready. Free for up to 10 dates; Plus $4.99/mo.
 - [CECO PDF](https://cecopdf.com/) - Fixes a wrong word in a PDF or a scanned page in the document's own font, and checks that nothing else on the page changed. Free to try; €0.99 per corrected document, or plans from €9.99/mo.
+- [Tacco](https://tacco.online/) - One slim edge-docked desktop panel that brings together everyday utilities (to-do list, desk notes, screenshot pinning, clipboard history, voice recorder, salary calculator, birthdays, quick note and more). Local-first, free core with optional membership.
 
 ## Project Management
 
