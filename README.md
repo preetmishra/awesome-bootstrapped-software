@@ -138,6 +138,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [KeyScreen](https://keyscreenapp.com) - Show key presses on your screen.
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
 - [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
+- [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
 
 ## Other
 
