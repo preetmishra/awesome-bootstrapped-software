@@ -83,6 +83,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
 - [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
 - [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
+- [Paycheck50](https://paycheck50.com) - Free take-home pay calculators for all 50 US states and DC, with federal and state withholding from official IRS and state rates. No signup.
 
 ## Marketing
 
