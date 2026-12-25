@@ -142,6 +142,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
 - [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
 - [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
+- [Mouse Jiggler for Mac](https://mousejigglermac.com) - Menu-bar app that keeps a Mac awake by moving the pointer after an idle delay, with adjustable range, interval and schedule. Free; optional PRO features.
 
 ## Other
 
