@@ -60,6 +60,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
 - [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
+- [WireGuard Manager](https://wg.vpnsmith.com) - Hosted dashboard for WireGuard servers and peers with automatic IP allocation, key rotation, .conf downloads and QR codes. Free for 1 server and 3 peers.
 - [QuickStatus.dev](https://quickstatus.dev) - Uptime monitoring for websites, APIs, servers, and cron jobs with a public status page built in.
 
 ## E-commerce
@@ -67,6 +68,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [HonorBox](https://honorboxx.github.io/honorbox/) - Sell digital products with just Stripe and GitHub: static storefront, checkout via Stripe Payment Links, delivery via private repo invites. MIT engine, $0/month, 0% platform fee.
 - [Listvane](https://listvane.com/?ref=awesome-bootstrapped-software) - Scans an online store's public pages for what Google Merchant Center reviews flag, then lists each issue with the page and the fix.
 - [Hang a Masterpiece](https://hangamasterpiece.com/) - Framed prints of 135,000 public-domain paintings from museum open-access collections, with a free AI assistant that suggests artworks, sizes and frames from a photo of your wall. Framed prints from €89 / $129.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Browser-local 4x6 thermal shipping label cropper with SKU packing notes and pick lists for e-commerce sellers; files stay on your device. 5 watermark-free exports/day free; $14.99-$19 one-time unlimited.
 
 ## Finance & Accounting
 
@@ -138,6 +140,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [KeyScreen](https://keyscreenapp.com) - Show key presses on your screen.
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
 - [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
+- [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
 
 ## Other
 
@@ -155,6 +158,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads. Pay once, no subscription.
 - [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
 - [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors, sent as a PDF in one tap.
+- [BikeSight](https://bikesight.app) - Checks your bike fit from a phone video filmed on an indoor trainer. Runs in the browser and the video stays on your device. Free fit check, then $9.99 for three full reports, no subscription.
 
 ## Contributing
 
