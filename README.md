@@ -61,6 +61,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
 - [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
 - [WireGuard Manager](https://wg.vpnsmith.com) - Hosted dashboard for WireGuard servers and peers with automatic IP allocation, key rotation, .conf downloads and QR codes. Free for 1 server and 3 peers.
+- [QuickStatus.dev](https://quickstatus.dev) - Uptime monitoring for websites, APIs, servers, and cron jobs with a public status page built in.
 
 ## E-commerce
 
