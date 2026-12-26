@@ -63,6 +63,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [WireGuard Manager](https://wg.vpnsmith.com) - Hosted dashboard for WireGuard servers and peers with automatic IP allocation, key rotation, .conf downloads and QR codes. Free for 1 server and 3 peers.
 - [QuickStatus.dev](https://quickstatus.dev) - Uptime monitoring for websites, APIs, servers, and cron jobs with a public status page built in.
 - [Sendly](https://sendly.now/?ref=github) - Email API for transactional sends, marketing campaigns and workflows. Free for 5,000 emails a month, then pay per email sent with no monthly fee.
+- [Upwatchly](https://upwatchly.com/) - Monitor websites, APIs, servers and cron jobs and publish incidents on a status page.
 
 ## E-commerce
 
