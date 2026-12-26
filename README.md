@@ -65,6 +65,8 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Sendly](https://sendly.now/?ref=github) - Email API for transactional sends, marketing campaigns and workflows. Free for 5,000 emails a month, then pay per email sent with no monthly fee.
 - [Upwatchly](https://upwatchly.com/) - Monitor websites, APIs, servers and cron jobs and publish incidents on a status page.
 
+- [Lemon Squeezy to Paddle / Dodo Kit](https://github.com/kentsmallt/lemonsqueezy-to-paddle-dodo-kit) - MIT toolkit for moving a Lemon Squeezy store to Paddle or Dodo before payments stop on March 31, 2027, including a license-key bridge and webhook adapters.
+
 ## E-commerce
 
 - [HonorBox](https://honorboxx.github.io/honorbox/) - Sell digital products with just Stripe and GitHub: static storefront, checkout via Stripe Payment Links, delivery via private repo invites. MIT engine, $0/month, 0% platform fee.
