@@ -105,6 +105,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 - [PodAnswer](https://podanswer.com) - Podcast discovery site that turns episode transcripts into searchable answer pages, each quote timestamped back to the audio and credited to the show. Every listed show gets a free page the host can claim. Free to list and browse, paid plans for published answer articles.
+- [NeoUGC](https://neougc.com) - Bootstrapped AI UGC video ad studio across 15 native-audio models with 9 free no-login browser utilities (ad cost calculator, 9:16 safe-zone preview, SRT converter) and MIT-licensed offline CLI tools. Free browser tools, $1.99 one-time intro (no auto-renew), Starter from $19/mo.
 
 ## Productivity
 
