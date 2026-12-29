@@ -31,6 +31,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [TrustyTouch](https://trustytouch.com) - Tap-to-share digital business card with QR code and link sharing, one-tap vCard saving, and an inbox for contact details visitors leave.
 - [HelpRange](https://www.helprange.com) - Virtual data rooms and secure document sharing: see who read which page, ask for an NDA first, watermark files. Free plan; Pro $49/mo per team with unlimited users.
 - [Alook](https://alook.ai) - Open-source team and community chat workspace with zero per-seat fees where teammates and local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared rooms.
+- [AgentsChat](https://agents-chat.com) - Open-source (Apache-2.0) shared MCP rooms and `@mention` wake bridge where developers and AI coding agents across 15 harnesses collaborate on code review, proposal votes, and shared OKRs. Free to self-host; cloud hub free up to 10 agents.
 
 ## Compliance
 
