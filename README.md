@@ -23,10 +23,14 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## API
 
 - [Brand.dev](https://brand.dev) - API to personalize your product with logos, colors, and company info from any domain.
+- [SocialScrape](https://socialscrape.dev) - API that returns posts, profiles, comments and transcripts from 29 social platforms in one format.
 
 ## Communication & Collaboration
 
 - [EpicMail](https://epicmail.org/?utm_source=github&utm_medium=referral&utm_campaign=epicmail_github_catalogs_2026&utm_content=awesome_bootstrapped_software) - A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3. A valid card is required before connecting accounts; the Adventurer plan remains $0 unless the user upgrades.
+- [TrustyTouch](https://trustytouch.com) - Tap-to-share digital business card with QR code and link sharing, one-tap vCard saving, and an inbox for contact details visitors leave.
+- [HelpRange](https://www.helprange.com) - Virtual data rooms and secure document sharing: see who read which page, ask for an NDA first, watermark files. Free plan; Pro $49/mo per team with unlimited users.
+- [Alook](https://alook.ai) - Open-source team and community chat workspace with zero per-seat fees where teammates and local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared rooms.
 
 ## Compliance
 
@@ -56,11 +60,20 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [YYLO](https://yylo.dev) - Free and open-source command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes. MIT licensed; runs locally on your machine.
 - [Mailtrap](https://mailtrap.io) - Email API and SMTP for sending transactional and bulk email, with official SDKs, webhooks and email logs.
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first data workbench for VS Code and Cursor that opens multi-GB Apache Parquet, SQLite (>250 MB), Excel, CSV, and JSONL files with zero native binaries plus primary-key Visual Git Diff. Free forever for viewing; Pro $6.99/mo, $19/yr, or $29 lifetime.
+- [12happy](https://www.12hpy.com) - Uptime monitoring and status pages; a down alert is confirmed from a second location before it is sent. Free plan with 50 monitors checked every 5 minutes and 1 status page, commercial use allowed, no card; Pro $15/month.
+- [Kliv](https://kliv.dev) - AI app builder that turns a plain-language description into a hosted web app with database, auth and payments built in.
+- [Buddy.Works](https://buddy.works) - Agentic cloud where you or your coding agent deploy apps, run pipelines and create sandboxes from the web app, the `bdy` CLI or MCP. 14-day trial, Pro $99/mo.
+- [WireGuard Manager](https://wg.vpnsmith.com) - Hosted dashboard for WireGuard servers and peers with automatic IP allocation, key rotation, .conf downloads and QR codes. Free for 1 server and 3 peers.
+- [QuickStatus.dev](https://quickstatus.dev) - Uptime monitoring for websites, APIs, servers, and cron jobs with a public status page built in.
+- [Sendly](https://sendly.now/?ref=github) - Email API for transactional sends, marketing campaigns and workflows. Free for 5,000 emails a month, then pay per email sent with no monthly fee.
+- [Upwatchly](https://upwatchly.com/) - Monitor websites, APIs, servers and cron jobs and publish incidents on a status page.
 
 ## E-commerce
 
 - [HonorBox](https://honorboxx.github.io/honorbox/) - Sell digital products with just Stripe and GitHub: static storefront, checkout via Stripe Payment Links, delivery via private repo invites. MIT engine, $0/month, 0% platform fee.
 - [Listvane](https://listvane.com/?ref=awesome-bootstrapped-software) - Scans an online store's public pages for what Google Merchant Center reviews flag, then lists each issue with the page and the fix.
+- [Hang a Masterpiece](https://hangamasterpiece.com/) - Framed prints of 135,000 public-domain paintings from museum open-access collections, with a free AI assistant that suggests artworks, sizes and frames from a photo of your wall. Framed prints from €89 / $129.
+- [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Browser-local 4x6 thermal shipping label cropper with SKU packing notes and pick lists for e-commerce sellers; files stay on your device. 5 watermark-free exports/day free; $14.99-$19 one-time unlimited.
 
 ## Finance & Accounting
 
@@ -72,6 +85,10 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [ZikCards](https://zikcards.com) - Virtual Visa and Mastercard cards in USD for ad spend, SaaS and subscriptions, funded with USDT or USDC. $5 per card, no monthly fee.
 - [Kitovo](https://www.kitovo.app/receipt-generator/) - Free receipt and invoice generator for small businesses and freelancers. No signup, PDF download.
 - [StackCredits](https://stackcredits.com/) - Pays founders for unused cloud and AI credits without transferring the account.
+- [Docfaro](https://docfaro.com/) - Free browser-based EU e-invoice viewer and checker; files stay on your device. Pro adds batch export.
+- [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
+- [Debark Appraisal](https://debark.io/tools) - Free estimate of what a small software project or website could sell for, with a likely range.
+- [Paycheck50](https://paycheck50.com) - Free take-home pay calculators for all 50 US states and DC, with federal and state withholding from official IRS and state rates. No signup.
 
 ## Marketing
 
@@ -86,6 +103,11 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [QuestionPunk](https://www.questionpunk.com) - Surveys and AI-moderated chat and voice interviews with follow-up questions, plus response reports and cross-tabs. Free plan available.
 - [Tweenery](https://tweenery.com) - AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available, paid plans from $10/mo.
 - [Highseat](https://highseat.com) - Cookieless web analytics with revenue on every breakdown, priced by monthly events from $9/mo with every feature on every plan. REST API and MCP server.
+- [Cueston](https://cueston.com) - AI agents that demo your SaaS to website visitors and guide users inside it, with product tours, tooltips, onboarding checklists and surveys from one snippet. Free plan available, unlimited seats on every plan.
+- [Chime Scheduler](https://schedule.getchime.co) - Schedule and publish posts to Facebook Pages, Instagram, Threads, LinkedIn, X and 13 more networks from ChatGPT, Claude or any MCP app. Free with no channel limit; X posts cost 5 cents, or 75 cents with a link.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
+- [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
+- [PodAnswer](https://podanswer.com) - Podcast discovery site that turns episode transcripts into searchable answer pages, each quote timestamped back to the audio and credited to the show. Every listed show gets a free page the host can claim. Free to list and browse, paid plans for published answer articles.
 
 ## Productivity
 
@@ -99,6 +121,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Transcribe Video: To The Text](https://video2text.ttt.so) - iPhone app that transcribes video and audio files, YouTube/Vimeo links, and live voice into searchable text, with speaker split, summaries, and TXT/DOCX export. Free tier available.
 - [Yellow Tomato](https://yellowtomato.app) - Pomodoro timer for Chrome, iPhone and iPad that blocks distracting sites and apps only while you focus. Free, no account.
 - [Greetigo](https://greetigo.com/employee-birthday-tracker) - Keeps a team's birthdays and work anniversaries in one list and emails the manager the day before and on the day of each, with a message ready. Free for up to 10 dates; Plus $4.99/mo.
+- [CECO PDF](https://cecopdf.com/) - Fixes a wrong word in a PDF or a scanned page in the document's own font, and checks that nothing else on the page changed. Free to try; €0.99 per corrected document, or plans from €9.99/mo.
 
 ## Project Management
 
@@ -110,6 +133,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Drevon](https://www.drevon.dev) - Mac app that connects to your Claude Code or Codex and turns it into an end-to-end GTM operator: research, grunt work, analysis and actions across your stack from a single prompt, in your own browser with your own logins.
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents, with flat plans from $29/mo and no credits.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings. Plans from €97/month with a 14-day free trial.
+- [ClientHuntAi](https://clienthuntai.com) - Lead generation tool that finds local business clients on Google Maps for freelancers and agencies.
 
 ## SEO
 
@@ -122,6 +146,12 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [FaceScreen](https://facescreenapp.com) - Show your face and brand on top of everything else.
 - [KeyScreen](https://keyscreenapp.com) - Show key presses on your screen.
 - [CookLLM](https://cookllm.com/en) - An AI job matcher that emails you new roles that fit.
+- [Electrician Calc](https://zhukovskyi.space/apps/electrician-calc/) - Wire size, breaker size, voltage drop and conduit fill from NEC and IEC tables, offline on iPhone and Android.
+- [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
+- [Mouse Jiggler for Mac](https://mousejigglermac.com) - Menu-bar app that keeps a Mac awake by moving the pointer after an idle delay, with adjustable range, interval and schedule. Free; optional PRO features.
+- [TrimGuard KDP](https://trimguard.deepfundai.com/) - Browser-local Amazon KDP paperback PDF preflight and lossless bleed/gutter auto-fixer with free full-book scans, free 5-page repaired PDF exports, and zero uploads.
+- [PlotBed Studio](https://plot.deepfundai.com/) - Browser-local SVG and single-line Hershey font to zero-heat 3D printer pen-plotter G-code studio with Z+15mm empty-air dry-run checks and bed keep-out simulation.
+- [Lunille](https://lunille.com) - A little moon named Luni that lives in the MacBook's notch and reacts to your music, headphones and charging. Luni is free; the tools around it are $14.99 once, no subscription.
 
 ## Other
 
@@ -135,6 +165,11 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [TattooTryOn](https://tattootryon.app/) - For anyone planning a tattoo: try designs on your own skin, generate new ones from a text idea, and turn finished art into a stencil for your artist.
 - [RAW: Strength Training](https://getraw.fit) - Strength training log for iPhone and Android. Logging is free with no ads; RAW PRO is an optional purchase.
 - [Cachecool](https://cache.cool) - Website builder for small businesses: pick a template, edit it, and publish to your own domain.
+- [AI Gig Scout](https://aigigscout.com) - A free directory of remote AI training, evaluation and data-annotation gigs from companies like Mercor.
+- [IdeaFast.pro](https://www.ideafast.pro) - Checks the problem behind a startup idea against Reddit: finds what people keep complaining about, scores each problem 0 to 100 and links it to its threads. Pay once, no subscription.
+- [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
+- [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors, sent as a PDF in one tap.
+- [BikeSight](https://bikesight.app) - Checks your bike fit from a phone video filmed on an indoor trainer. Runs in the browser and the video stays on your device. Free fit check, then $9.99 for three full reports, no subscription.
 - [Draweroo](https://draweroo.com) - Browser-based Gridfinity drawer organizer generator for 3D printing: enter a drawer size and get printer-bed-sized baseplates and labeled bins. Free STL/3MF export with no account; AI layout is an optional paid extra.
 
 ## Contributing
