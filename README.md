@@ -147,6 +147,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [GladDoc](https://gladdoc.com) - Free browser-based PDF and everyday tools to edit, merge, split and convert documents without signup; files stay on your device.
 - [Mouse Jiggler for Mac](https://mousejigglermac.com) - Menu-bar app that keeps a Mac awake by moving the pointer after an idle delay, with adjustable range, interval and schedule. Free; optional PRO features.
 - [TrimGuard KDP](https://trimguard.deepfundai.com/) - Browser-local Amazon KDP paperback PDF preflight and lossless bleed/gutter auto-fixer with free full-book scans, free 5-page repaired PDF exports, and zero uploads.
+- [PlotBed Studio](https://plot.deepfundai.com/) - Browser-local SVG and single-line Hershey font to zero-heat 3D printer pen-plotter G-code studio with Z+15mm empty-air dry-run checks and bed keep-out simulation.
 
 ## Other
 
