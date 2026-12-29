@@ -30,6 +30,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [EpicMail](https://epicmail.org/?utm_source=github&utm_medium=referral&utm_campaign=epicmail_github_catalogs_2026&utm_content=awesome_bootstrapped_software) - A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3. A valid card is required before connecting accounts; the Adventurer plan remains $0 unless the user upgrades.
 - [TrustyTouch](https://trustytouch.com) - Tap-to-share digital business card with QR code and link sharing, one-tap vCard saving, and an inbox for contact details visitors leave.
 - [HelpRange](https://www.helprange.com) - Virtual data rooms and secure document sharing: see who read which page, ask for an NDA first, watermark files. Free plan; Pro $49/mo per team with unlimited users.
+- [Alook](https://alook.ai) - Open-source team and community chat workspace with zero per-seat fees where teammates and local AI coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared rooms.
 
 ## Compliance
 
