@@ -67,6 +67,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [QuickStatus.dev](https://quickstatus.dev) - Uptime monitoring for websites, APIs, servers, and cron jobs with a public status page built in.
 - [Sendly](https://sendly.now/?ref=github) - Email API for transactional sends, marketing campaigns and workflows. Free for 5,000 emails a month, then pay per email sent with no monthly fee.
 - [Upwatchly](https://upwatchly.com/) - Monitor websites, APIs, servers and cron jobs and publish incidents on a status page.
+- [PayOnceKit](https://kit.xiaomidi.fun/) - Astro 5 + Cloudflare Pages starter kit for shipping offline-first, one-time-payment PWAs with WebCrypto ECDSA P-256 offline license verification and zero monthly server cost. Free MIT core starter on GitHub; complete Pro source kit $79 one-time.
 
 ## E-commerce
 
