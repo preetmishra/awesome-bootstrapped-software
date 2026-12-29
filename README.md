@@ -23,6 +23,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## API
 
 - [Brand.dev](https://brand.dev) - API to personalize your product with logos, colors, and company info from any domain.
+- [SocialScrape](https://socialscrape.dev) - API that returns posts, profiles, comments and transcripts from 29 social platforms in one format.
 
 ## Communication & Collaboration
 
