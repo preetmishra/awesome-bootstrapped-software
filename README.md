@@ -170,6 +170,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [PepeHost](https://pepehost.eu/en/) - Minecraft server hosting in Europe with plans from €0.99/week, Ryzen 9 9950X servers in Warsaw and a free 7-day test server.
 - [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors, sent as a PDF in one tap.
 - [BikeSight](https://bikesight.app) - Checks your bike fit from a phone video filmed on an indoor trainer. Runs in the browser and the video stays on your device. Free fit check, then $9.99 for three full reports, no subscription.
+- [Draweroo](https://draweroo.com) - Browser-based Gridfinity drawer organizer generator for 3D printing: enter a drawer size and get printer-bed-sized baseplates and labeled bins. Free STL/3MF export with no account; AI layout is an optional paid extra.
 
 ## Contributing
 
