@@ -109,6 +109,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 - [PodAnswer](https://podanswer.com) - Podcast discovery site that turns episode transcripts into searchable answer pages, each quote timestamped back to the audio and credited to the show. Every listed show gets a free page the host can claim. Free to list and browse, paid plans for published answer articles.
+- [Warmr](https://warmr.pt-pro.ch/en/) - Schedule posts to Instagram, TikTok, LinkedIn and YouTube Shorts, with approval before publishing and a hosted MCP server for Claude and ChatGPT. Free plan with 12 posts a month per network, paid plans from CHF 19/mo.
 
 ## Productivity
 
