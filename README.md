@@ -39,6 +39,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## CRM
 
 - [Dronelist](https://dronelist.io) - Vertical CRM for commercial drone operators: pipeline, proposals with margin, and price book. Free plan; Pro $20/mo.
+- [EmberRoq](https://emberroq.com) - Customer tracking, estimating, scheduling and invoicing for plumbing, HVAC and mechanical trade contractors, with online booking, route planning and phone signatures. 14-day free trial, no credit card needed; plans from $59/mo.
 - [Hexvan](https://hexvan.com) - Simple CRM for tradespeople like plumbers, electricians and roofers: customers, jobs, quotes and invoices. One flat price for the whole team, £15/mo.
 
 ## Customer Support
