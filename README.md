@@ -172,6 +172,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [SiteLog](https://zhukovskyi.space/apps/sitelog/) - Daily site reports and punch lists with photos for small contractors, sent as a PDF in one tap.
 - [BikeSight](https://bikesight.app) - Checks your bike fit from a phone video filmed on an indoor trainer. Runs in the browser and the video stays on your device. Free fit check, then $9.99 for three full reports, no subscription.
 - [Draweroo](https://draweroo.com) - Browser-based Gridfinity drawer organizer generator for 3D printing: enter a drawer size and get printer-bed-sized baseplates and labeled bins. Free STL/3MF export with no account; AI layout is an optional paid extra.
+- [Cambler](https://cambler.app/) - On-device retro camera and camcorder app for iPhone and Android with 39 classic film, CCD, flip-phone, and MiniDV bodies, 5 prime lens profiles (21–90mm), Zero-Sharpen rendering, and manual controls. Free download with a 7-day full free trial for eligible users, then an optional monthly Cambler Pro subscription.
 
 ## Contributing
 
