@@ -153,6 +153,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [TrimGuard KDP](https://trimguard.deepfundai.com/) - Browser-local Amazon KDP paperback PDF preflight and lossless bleed/gutter auto-fixer with free full-book scans, free 5-page repaired PDF exports, and zero uploads.
 - [PlotBed Studio](https://plot.deepfundai.com/) - Browser-local SVG and single-line Hershey font to zero-heat 3D printer pen-plotter G-code studio with Z+15mm empty-air dry-run checks and bed keep-out simulation.
 - [Lunille](https://lunille.com) - A little moon named Luni that lives in the MacBook's notch and reacts to your music, headphones and charging. Luni is free; the tools around it are $14.99 once, no subscription.
+- [FastFaceSwap](https://fastfaceswap.live/) - Real-time webcam face swap, anime restyle and outfit try-on on cloud GPUs, in the browser or as a virtual camera for Zoom, Discord and OBS.
 
 ## Other
 
