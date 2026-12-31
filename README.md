@@ -154,6 +154,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [PlotBed Studio](https://plot.deepfundai.com/) - Browser-local SVG and single-line Hershey font to zero-heat 3D printer pen-plotter G-code studio with Z+15mm empty-air dry-run checks and bed keep-out simulation.
 - [Lunille](https://lunille.com) - A little moon named Luni that lives in the MacBook's notch and reacts to your music, headphones and charging. Luni is free; the tools around it are $14.99 once, no subscription.
 - [FastFaceSwap](https://fastfaceswap.live/) - Real-time webcam face swap, anime restyle and outfit try-on on cloud GPUs, in the browser or as a virtual camera for Zoom, Discord and OBS.
+- [VideoTranslator.org](https://videotranslator.org) - AI video subtitle translator and 31-language AI voice dubbing studio for videos up to 2 hours, with browser-local FFmpeg tools, a free SRT translator, and pay-as-you-go credits starting at $2 (no subscription required).
 - [Xiaoer Omia](https://xiaoeromia.com/sketchup-viewer) - Local Mac/Windows viewer for SKP, 2D DWG/DXF, STEP, Rhino & 150+ formats, no uploads or account. Free tier + 5 shared pro files; $19.90 once, no subscription.
 
 ## Other
