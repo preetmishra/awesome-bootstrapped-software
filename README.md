@@ -35,6 +35,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## Compliance
 
 - [ComplyOnSite](https://complyonsite.com/) - Construction health, safety and environmental compliance software for UK contractors.
+- [SecVault Questionnaire Matcher](https://sec-questionnaire-vault.applecore-mcp.workers.dev/) - Offline browser-local deterministic BM25 matcher that answers enterprise B2B SaaS security questionnaires from your Git-versioned JSON policy vault without LLM hallucinations or cloud uploads. Free browser matcher (up to 25 rows); Pro CLI $39 one-time.
 
 ## CRM
 
