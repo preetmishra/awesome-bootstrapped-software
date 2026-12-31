@@ -109,6 +109,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-order subreddit rule checks, logged-out visibility verification, and a 48-hour retention guarantee. Pay-as-you-go credits from $18, no subscription.
 - [BulkPublish](https://www.bulkpublish.com) - Schedule, publish and manage social media across 15 networks, with a shared inbox, comment moderation and analytics. Free plan with 3 channels, Pro $13.99/mo.
 - [PodAnswer](https://podanswer.com) - Podcast discovery site that turns episode transcripts into searchable answer pages, each quote timestamped back to the audio and credited to the show. Every listed show gets a free page the host can claim. Free to list and browse, paid plans for published answer articles.
+- [Warmr](https://warmr.pt-pro.ch/en/) - Schedule posts to Instagram, TikTok, LinkedIn and YouTube Shorts, with approval before publishing and a hosted MCP server for Claude and ChatGPT. Free plan with 12 posts a month per network, paid plans from CHF 19/mo.
 
 ## Productivity
 
@@ -154,6 +155,8 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [PlotBed Studio](https://plot.deepfundai.com/) - Browser-local SVG and single-line Hershey font to zero-heat 3D printer pen-plotter G-code studio with Z+15mm empty-air dry-run checks and bed keep-out simulation.
 - [Lunille](https://lunille.com) - A little moon named Luni that lives in the MacBook's notch and reacts to your music, headphones and charging. Luni is free; the tools around it are $14.99 once, no subscription.
 - [FastFaceSwap](https://fastfaceswap.live/) - Real-time webcam face swap, anime restyle and outfit try-on on cloud GPUs, in the browser or as a virtual camera for Zoom, Discord and OBS.
+- [VideoTranslator.org](https://videotranslator.org) - AI video subtitle translator and 31-language AI voice dubbing studio for videos up to 2 hours, with browser-local FFmpeg tools, a free SRT translator, and pay-as-you-go credits starting at $2 (no subscription required).
+- [Xiaoer Omia](https://xiaoeromia.com/sketchup-viewer) - Local Mac/Windows viewer for SKP, 2D DWG/DXF, STEP, Rhino & 150+ formats, no uploads or account. Free tier + 5 shared pro files; $19.90 once, no subscription.
 - [VelvetSeal](https://seal.deepfundai.com/?utm_source=github) - Browser-local studio for wax-sealed digital letters encoded inside #v1 URL fragments with recipient-timezone midnight locks, local Polaroid previews, and printable A5 or 4x6 QR postcard PDFs. Free preview, no signup, zero server uploads.
 
 ## Other
