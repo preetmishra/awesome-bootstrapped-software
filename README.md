@@ -24,6 +24,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 
 - [Brand.dev](https://brand.dev) - API to personalize your product with logos, colors, and company info from any domain.
 - [SocialScrape](https://socialscrape.dev) - API that returns posts, profiles, comments and transcripts from 29 social platforms in one format.
+- [LocaFact Render](https://locafact.com/workflows) - Deterministic HTML and SVG to PNG/JPG image rendering API and MCP server for n8n workflows and automated social cards. Free 3-preview demo; $39 one-time for 3,000 renders (credits never expire).
 
 ## Communication & Collaboration
 
@@ -35,7 +36,6 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 ## Compliance
 
 - [ComplyOnSite](https://complyonsite.com/) - Construction health, safety and environmental compliance software for UK contractors.
-- [SecVault Questionnaire Matcher](https://sec-questionnaire-vault.applecore-mcp.workers.dev/) - Offline browser-local deterministic BM25 matcher that answers enterprise B2B SaaS security questionnaires from your Git-versioned JSON policy vault without LLM hallucinations or cloud uploads. Free browser matcher (up to 25 rows); Pro CLI $39 one-time.
 
 ## CRM
 
