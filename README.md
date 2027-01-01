@@ -24,6 +24,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 
 - [Brand.dev](https://brand.dev) - API to personalize your product with logos, colors, and company info from any domain.
 - [SocialScrape](https://socialscrape.dev) - API that returns posts, profiles, comments and transcripts from 29 social platforms in one format.
+- [SuperToken](https://supertoken.id/en/) - Prepaid multi-model AI API marketplace with one OpenAI- and Anthropic-compatible endpoint for 20 paid models, billed from prepaid IDR packages paid by QRIS, virtual account, debit card, or USDC.
 - [LocaFact Render](https://locafact.com/workflows) - Deterministic HTML and SVG to PNG/JPG image rendering API and MCP server for n8n workflows and automated social cards. Free 3-preview demo; $39 one-time for 3,000 renders (credits never expire).
 
 ## Communication & Collaboration
@@ -76,6 +77,8 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Listvane](https://listvane.com/?ref=awesome-bootstrapped-software) - Scans an online store's public pages for what Google Merchant Center reviews flag, then lists each issue with the page and the fix.
 - [Hang a Masterpiece](https://hangamasterpiece.com/) - Framed prints of 135,000 public-domain paintings from museum open-access collections, with a free AI assistant that suggests artworks, sizes and frames from a photo of your wall. Framed prints from €89 / $129.
 - [LabelTrim Pro](https://labeltrim.deepfundai.com/) - Browser-local 4x6 thermal shipping label cropper with SKU packing notes and pick lists for e-commerce sellers; files stay on your device. 5 watermark-free exports/day free; $14.99-$19 one-time unlimited.
+- [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) - Browser-local EU/UK VAT, IOSS double-tax reclaim, and EPR reconciliation Chrome extension for Amazon sellers; parses reports in-browser with zero server uploads. Free local audit; $19.99 one-time Pro unlock.
+- [Coupang Reconciler](https://coupang.metamirror.club/) - Browser-local Coupang settlement, Rocket Growth gross-up, and overseas buying agency VAT reconciler for Korean e-commerce sellers. Free local audit; $9.99 one-time Pro unlock.
 
 ## Finance & Accounting
 
