@@ -161,6 +161,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [VideoTranslator.org](https://videotranslator.org) - AI video subtitle translator and 31-language AI voice dubbing studio for videos up to 2 hours, with browser-local FFmpeg tools, a free SRT translator, and pay-as-you-go credits starting at $2 (no subscription required).
 - [Xiaoer Omia](https://xiaoeromia.com/sketchup-viewer) - Local Mac/Windows viewer for SKP, 2D DWG/DXF, STEP, Rhino & 150+ formats, no uploads or account. Free tier + 5 shared pro files; $19.90 once, no subscription.
 - [VelvetSeal](https://seal.deepfundai.com/?utm_source=github) - Browser-local studio for wax-sealed digital letters encoded inside #v1 URL fragments with recipient-timezone midnight locks, local Polaroid previews, and printable A5 or 4x6 QR postcard PDFs. Free preview, no signup, zero server uploads.
+- [Zetrenoid](https://zetrenoid.com) - Free browser-based tools for CSV, Excel, JSONL, Parquet and SQLite files; no signup and files stay on your device.
 
 ## Other
 
