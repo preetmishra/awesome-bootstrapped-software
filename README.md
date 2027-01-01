@@ -26,6 +26,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [SocialScrape](https://socialscrape.dev) - API that returns posts, profiles, comments and transcripts from 29 social platforms in one format.
 - [SuperToken](https://supertoken.id/en/) - Prepaid multi-model AI API marketplace with one OpenAI- and Anthropic-compatible endpoint for 20 paid models, billed from prepaid IDR packages paid by QRIS, virtual account, debit card, or USDC.
 - [LocaFact Render](https://locafact.com/workflows) - Deterministic HTML and SVG to PNG/JPG image rendering API and MCP server for n8n workflows and automated social cards. Free 3-preview demo; $39 one-time for 3,000 renders (credits never expire).
+- [Teapot Router](https://teapotrouter.com) - Claude and GPT API gateway with one key for OpenAI- and Anthropic-compatible endpoints. Prepaid pay-per-request billing from $3 (refundable, balance never expires), with a cost record for every request.
 
 ## Communication & Collaboration
 
