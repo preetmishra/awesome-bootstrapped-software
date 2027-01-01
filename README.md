@@ -140,6 +140,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [LeadSets](https://www.leadsets.ai) - Unlimited B2B Contact Data for AI agents, with flat plans from $29/mo and no credits.
 - [MimikFlow](https://mimikflow.com) - AI SDR for LinkedIn that finds B2B prospects, sends personalized invitations and follow-ups, and books meetings. Plans from €97/month with a 14-day free trial.
 - [ClientHuntAi](https://clienthuntai.com) - Lead generation tool that finds local business clients on Google Maps for freelancers and agencies.
+- [Outreach2day](https://outreach2day.com) - Cold email mailboxes on your own domains with DNS setup, warmup and an email and LinkedIn sequencer. $2.50 per mailbox a month.
 
 ## SEO
 
