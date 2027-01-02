@@ -94,6 +94,7 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
 - [Debark Appraisal](https://debark.io/tools) - Free estimate of what a small software project or website could sell for, with a likely range.
 - [Paycheck50](https://paycheck50.com) - Free take-home pay calculators for all 50 US states and DC, with federal and state withholding from official IRS and state rates. No signup.
+- [ShinkokuSnap](https://moretea-lab.tech/en/shinkokusnap/) - Browser-local Japanese tax filing (Kakutei Shinkoku) and Qualified Invoice (T-number) receipt organizer and 8%/10% consumption-tax split toolkit for freelancers and solo founders in Japan; files stay on your device, no signup.
 
 ## Marketing
 
