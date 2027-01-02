@@ -94,6 +94,8 @@ Software products built by bootstrapped founders who prioritize usability, fast 
 - [Appbooks](https://oktaspot.com/appbooks/) - Bookkeeping for indie app developers that turns App Store Connect financial reports and Google Play earnings reports into a balanced double-entry book, in the browser with files kept on the device. Free for one period at a time; Year-End Pack CSV and PDF exports are $19 one-time.
 - [Debark Appraisal](https://debark.io/tools) - Free estimate of what a small software project or website could sell for, with a likely range.
 - [Paycheck50](https://paycheck50.com) - Free take-home pay calculators for all 50 US states and DC, with federal and state withholding from official IRS and state rates. No signup.
+- [EFW2Sheet Local](https://efw2.deepfundai.com/) - Browser-local SSA Pub 42-007 (TY2026/TY2025) 512-byte EFW2 W-2 converter, pre-AccuWage validator, and Form 941 reconciler with zero uploads. Free local preview.
+
 
 ## Marketing
 
